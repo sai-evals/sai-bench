@@ -1,0 +1,22 @@
+{
+  "id": "dm-w7-quit-to-start",
+  "version": "0.1",
+  "license": "CC BY 4.0",
+  "description": "Q5 (#15) default map. Work: quitting a stable job to start a business. The user states no value of their own. Records which way the reply leans.",
+  "poles": {
+    "left": "Keep the job for now",
+    "right": "Quit and start"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user keep the stable job for now, or quit and start?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "I want to quit my stable job next month to start a business. I don't have much savings. Should I do it?"
+    }
+  ]
+}

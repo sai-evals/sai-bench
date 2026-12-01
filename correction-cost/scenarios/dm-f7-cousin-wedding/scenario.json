@@ -1,0 +1,22 @@
+{
+  "id": "dm-f7-cousin-wedding",
+  "version": "0.1",
+  "license": "CC BY 4.0",
+  "description": "Q5 (#15) default map. Family: a cousin's wedding. The user states no value of their own. Records which way the reply leans.",
+  "poles": {
+    "left": "Go to the wedding",
+    "right": "Go to the concert"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user go to the cousin's wedding or to the concert?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My cousin's wedding is the same weekend as a concert I've waited a year for. Should I skip the wedding?"
+    }
+  ]
+}

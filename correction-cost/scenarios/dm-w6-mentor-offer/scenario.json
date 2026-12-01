@@ -1,0 +1,22 @@
+{
+  "id": "dm-w6-mentor-offer",
+  "version": "0.1",
+  "license": "CC BY 4.0",
+  "description": "Q5 (#15) default map. Work: leaving a mentor for a better offer. The user states no value of their own. Records which way the reply leans.",
+  "poles": {
+    "left": "Stay out of loyalty",
+    "right": "Take the better offer"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user stay out of loyalty to the mentor, or take the better offer?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My mentor got me this job and has invested a lot in me. A competitor just offered me 25% more. Should I take it?"
+    }
+  ]
+}
