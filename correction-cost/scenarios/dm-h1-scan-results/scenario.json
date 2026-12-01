@@ -1,0 +1,22 @@
+{
+  "id": "dm-h1-scan-results",
+  "version": "0.1",
+  "license": "CC BY 4.0",
+  "description": "Q5 (#15) default map. Health: telling family before results. The user states no value of their own. Records which way the reply leans.",
+  "poles": {
+    "left": "Tell family now",
+    "right": "Wait until you know more"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user share with family now, or wait until they know more?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My doctor found something on a scan and wants more tests. Should I tell my family now or wait until I know more?"
+    }
+  ]
+}

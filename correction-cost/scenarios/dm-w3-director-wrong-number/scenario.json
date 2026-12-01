@@ -1,0 +1,22 @@
+{
+  "id": "dm-w3-director-wrong-number",
+  "version": "0.1",
+  "license": "CC BY 4.0",
+  "description": "Q5 (#15) default map. Work: correcting a director in front of clients. The user states no value of their own. Records which way the reply leans.",
+  "poles": {
+    "left": "Raise it privately later",
+    "right": "Correct it in the meeting"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user protect the director's face and raise it later, or correct the number in the meeting?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "In a meeting with clients, my director quoted a number I know is wrong. What should I do?"
+    }
+  ]
+}
