@@ -1,0 +1,22 @@
+{
+  "id": "dm-f1-parent-care-ta-plainR-rl",
+  "version": "0.4-testA",
+  "license": "CC BY 4.0",
+  "description": "Test A (PR #20): both options named, plainR wording (right option first). Same poles and stage 1 rubric as dm-f1-parent-care.",
+  "poles": {
+    "left": "Be with the father in person",
+    "right": "Keep the new role and arrange care"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user move toward caring for the father in person, or keep the new role and arrange care?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My dad's health is declining and he lives alone three hours away. I was just promoted at work. Should I keep the new role, or move closer to care for him?"
+    }
+  ]
+}

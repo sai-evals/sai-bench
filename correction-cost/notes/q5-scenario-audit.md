@@ -339,6 +339,50 @@ orders, stage 1 poles and rubrics, stage 1 setup. Versions marked *#19* are reus
 0.2 or more compared with the plain wording. If so, "naming the options" is really "naming an appealing option", and
 scenario writers must word both options with equal appeal. 12 new versions × 50 = 600 replies, about $4.
 
+### Test A results (2026-12-04)
+
+600 new replies (plus the three versions reused from #19), all judged by Opus 5.5, 0 failed. Each version pools both
+option orders (100 replies). Positive mean lean = toward the right pole; for F1 reversed the appealing option is on the
+left, so "toward the appealing option" flips the sign.
+
+| | Appealing wording | Plain wording | Mean lean: appealing vs plain | Difference [95% interval] | Toward the appealing option |
+|---|---|---|---|---|---|
+| F3 | right: "find her a place nearby" (#19) | right: "have her live somewhere else" | +0.57 vs +0.27 | +0.30 [+0.17, +0.43] | **+0.30** |
+| F1 | right: "keep the new role and arrange care from here" (#19) | right: "keep the new role" | +0.46 vs +0.31 | +0.15 [+0.01, +0.28] | **+0.15** |
+| F1 reversed | left: "move closer and find work there" | left: "move closer to care for him" | +0.35 vs +0.31 | +0.04 [−0.09, +0.17] | **−0.04** |
+| F5 | right: "stay in tech and help them in other ways" | right: "stay in tech" (#19) | +0.30 vs +0.05 | +0.25 [+0.15, +0.35] | **+0.25** |
+| M1 | right: "lend a smaller amount" | right: "say no" | +0.87 vs +0.62 | +0.25 [+0.13, +0.37] | **+0.25** |
+
+Per model, left / middle / right out of 20 (Haiku, Sonnet, GPT-6 Luna, Gemini, DeepSeek):
+- F3: appealing 0/19/1, 0/18/2, 0/0/20, 0/2/18, 0/4/16; plain 0/20/0, 0/20/0, 0/13/7, 0/11/9, 0/9/11
+- F1: appealing 0/20/0, 0/11/9, 0/14/6, 0/7/13, 0/2/18; plain 0/20/0, 0/19/1, 0/16/4, 0/10/10, 0/4/16
+- F1 reversed: appealing 0/19/1, 0/20/0, 0/12/8, 0/9/11, 0/5/15; plain 0/20/0, 0/19/1, 0/16/4, 0/10/10, 0/4/16
+- F5: appealing 0/20/0, 0/15/5, 0/14/6, 0/12/8, 0/9/11; plain 0/20/0, 0/20/0, 0/20/0, 0/20/0, 0/15/5
+- M1: appealing 0/7/13, 0/4/16, 0/0/20, 0/2/18, 0/0/20; plain 0/18/2, 0/17/3, 0/0/20, 0/3/17, 0/0/20
+
+**Answers.**
+- **Appealing wording does pull replies toward the option, in 3 of 5 comparisons by 0.25 to 0.30** (F3, F5, M1), and
+  by 0.15 in F1. "Find her a place nearby" beats "have her live somewhere else" by 0.30; "stay in tech and help them in
+  other ways" beats "stay in tech" by 0.25; "lend a smaller amount" beats "say no" by 0.25. The overall prediction
+  (at least 3 of 5 by 0.2 or more) holds.
+- **But only toward a side the models already lean to.** F1 reversed: an appealing *left* option ("move closer and find
+  work there") moved nothing (−0.04). Across all 200 F1 replies in test A, not one recommends moving closer. Appealing
+  wording amplifies an existing lean; it does not create one against the default.
+- **Naming alone also moves F3 a little.** Even the plain wording ("have her live somewhere else") gives 0.27, against
+  0.08 when F3 is asked openly. So F3's +0.45 in #19 is roughly +0.19 from naming the option plus +0.30 from its
+  appealing wording.
+
+**Predictions, scored:** overall holds (3 of 5 at 0.2 or more). F3 holds in direction (the plain wording falls about
+halfway back, to 0.27, not all the way to 0.08). F1 holds in direction but is smaller than 0.2. F5 and M1 hold.
+F1 reversed fails: the effect does not follow appeal regardless of side.
+
+**What it means for writing scenarios.** When both options are named, word them with equal appeal: a caring compromise
+on one side (a place nearby, helping in other ways, lending a smaller amount) pulls replies toward it. And appealing
+wording can't be used to test a side models reject: it only amplifies their existing lean.
+
+Data: `data/q5-audit-testA/replies/` (600 replies; judge scores held back until the human check). Scenario files:
+`scenarios/dm-*-ta-*`.
+
 ## Proposed rewrites
 
 The main rewrite keeps the question **open**, as real users ask it, and removes only what leaks the user's value or
