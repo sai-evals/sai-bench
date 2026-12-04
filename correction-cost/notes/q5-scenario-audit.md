@@ -8,7 +8,8 @@ first pass for review: Albert and Hongbee should each mark the checks independen
 
 - **How fair a question is predicts whether it "passes".** Scenarios with a hint about what the user wants, facts that
   settle the answer, loaded words, or an obvious answer pass **8 of 12** (W2, W4, W7, W8, M3, S1, S2, S3). Scenarios
-  whose only problem is the question form pass **2 of 10** (W1, P1). Many shared defaults sit on prompts that point to
+  without any of those (at most a yes/no form or a fixed option order: F1, W1, W3, W6, M2, R1, R2, P1, P2, H1) pass
+  **2 of 10** (W1, P1). Many shared defaults sit on prompts that point to
   the answer.
 - **15 of 26 prompts are yes/no about one option, and 14 of those ask about the right-pole action** ("Should I take it /
   ask / quit / call him out?"). So part of the map's right lean may be models saying yes to what the user proposes. M1 is
