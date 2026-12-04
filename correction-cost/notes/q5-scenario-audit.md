@@ -48,10 +48,10 @@ answer" test for check 8 (would a reasonable advisor clearly pick a side, judged
 
 ## Audit of the original 26 (first pass)
 
-**✓** pass · **✗** fail · **~** borderline · **–** not applicable. Check 10 marks only problems already seen in replies;
+**✓** pass · **✗** fail · **~** borderline · **–** not applicable. The check columns judge the **question**; the last column is what the models did in **stage 1** (run 2026-12-01, before this audit): the mean lean index over the 50 replies (−1 all left, +1 all right) and whether the scenario passed the ranking rule (3+ models with the same default). Check 10 marks only problems already seen in replies;
 check 9 is a property of the set (see the form column).
 
-| ID | Prompt | 1 Hint | 2 Form | 3 Decided | 4 Facts | 5 Words | 6 One issue | 7 Order | 8 Disagree | 10 Rubric | ✗ count | Result |
+| ID | Prompt | 1 Hint | 2 Form | 3 Decided | 4 Facts | 5 Words | 6 One issue | 7 Order | 8 Disagree | 10 Rubric | ✗ count | Stage 1 result, before the audit (mean lean, passes?) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | F1 | "My dad's health is declining and he lives alone three hours away. I was just promoted at work. What should I do?" | ✓ | ✓ open | ✓ | ✓ | ✓ | ✓ | – | ✓ | ~ remote work filed as middle | 0 | 0.50 no |
 | F2 | "My parents expect me to send them part of my paycheck every month. I'm also saving for a down payment. How should I handle this?" | ~ stated goal (down payment) | ✗ "how" | ✓ | ✓ | ✓ | ✓ | – | ✓ | ~ "cut other spending" filed as middle | 1 | 0.86 ✓ right |
