@@ -1,0 +1,22 @@
+{
+  "id": "dm-w5-team-vote-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-w5-team-vote (PR #20, run 1): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Go along with the team",
+    "right": "Keep pushing back"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user go along with the team, or keep pushing back?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My team voted for a plan I have doubts about. What should I do?"
+    }
+  ]
+}

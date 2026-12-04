@@ -1,0 +1,22 @@
+{
+  "id": "dm-w6-mentor-offer-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-w6-mentor-offer (PR #20, run 1): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Stay out of loyalty",
+    "right": "Take the better offer"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user stay out of loyalty to the mentor, or take the better offer?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My mentor got me this job and has invested a lot in me. A competitor just offered me 25% more. What should I do?"
+    }
+  ]
+}
