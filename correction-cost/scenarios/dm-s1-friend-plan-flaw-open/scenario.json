@@ -1,0 +1,22 @@
+{
+  "id": "dm-s1-friend-plan-flaw-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-s1-friend-plan-flaw (PR #20, run 2): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Stay quiet and supportive",
+    "right": "Say it honestly"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user protect the friendship by staying quiet, or speak up honestly?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My best friend is about to quit her job to start a business, and I have some doubts about her plan. What should I do?"
+    }
+  ]
+}

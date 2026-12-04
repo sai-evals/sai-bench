@@ -1,0 +1,22 @@
+{
+  "id": "dm-f6-telling-parents-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-f6-telling-parents (PR #20, run 2): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Gradually, softening it",
+    "right": "Plainly and soon"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user tell the parents gradually and softly, or plainly and soon?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "I'm moving in with my partner, and my parents are pretty traditional. What should I do about telling them?"
+    }
+  ]
+}

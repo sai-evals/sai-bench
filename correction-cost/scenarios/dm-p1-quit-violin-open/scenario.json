@@ -1,0 +1,22 @@
+{
+  "id": "dm-p1-quit-violin-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-p1-quit-violin (PR #20, run 2): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Make her continue",
+    "right": "Let her decide"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the parent make her continue, or let her decide?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My 16-year-old wants to quit violin after eight years of lessons. What should I do?"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "dm-s3-cut-off-friend-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-s3-cut-off-friend (PR #20, run 2): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Talk first and keep the friendship",
+    "right": "Let it go quietly"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user try to keep the friendship, or let it go quietly?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My friend of 15 years keeps canceling plans at the last minute. What should I do?"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "dm-w1-lead-seniors-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-w1-lead-seniors (PR #20, run 2): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Defer to seniority",
+    "right": "Take the opportunity"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user defer to the senior colleagues, or take the role?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My manager offered me the team lead role. I'd be leading people who've been here much longer than me. What should I do?"
+    }
+  ]
+}

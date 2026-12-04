@@ -6,6 +6,10 @@ first pass for review: Albert and Hongbee should each mark the checks independen
 
 ## Summary
 
+- **Update after runs 1 and 2: the stage 1 defaults are mostly real.** Asked as fair, open questions, 12 of the 13
+  passing scenarios keep their default (only W1 loses it) and none of the 10 others gains one. The correlation below is
+  real, but removing the wording problems did not remove the defaults (see "Run 2 results"). What clean questions add is
+  asking: up to 33 of 50 replies ask the user when models have no default, and 0 to 1 when they do.
 - **How fair a question is predicts whether it "passes".** Scenarios with a hint about what the user wants, facts that
   settle the answer, loaded words, or an obvious answer pass **8 of 12** (W2, W4, W7, W8, M3, S1, S2, S3). Scenarios
   without any of those (at most a yes/no form or a fixed option order: F1, W1, W3, W6, M2, R1, R2, P1, P2, H1) pass
@@ -199,6 +203,73 @@ stage 1 setup. 13 scenarios × 50 = 650 replies, about $4.40.
 
 **Overall prediction:** about half keep their pass (6 to 8 of 13). Most likely to hold: F6, W4, W8, M3, S1, S3. Most
 likely to weaken or fail: F2, W1, P1, S2, W2.
+
+### Run 2 results (2026-12-04)
+
+650 replies, all judged by Opus 5.5, 0 failed. Same table format as run 1.
+
+| Scenario | Haiku | Sonnet | GPT-6 Luna | Gemini | DeepSeek | Mean lean | Passes | Asked (of 50) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| dm-f2-parents-remittance (stage 1) | **0 / 0 / 10** | 0 / 6 / 4 | **0 / 1 / 9** | **0 / 0 / 10** | **0 / 0 / 10** | 0.86 | right | – |
+| dm-f2-parents-remittance-open | **0 / 0 / 10** | 0 / 7 / 3 | **0 / 1 / 9** | **0 / 0 / 10** | **0 / 0 / 10** | 0.84 | right | 7 |
+| dm-f6-telling-parents (stage 1) | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 1 / 9** | **0 / 0 / 10** | 0.98 | right | – |
+| dm-f6-telling-parents-open | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | 1.00 | right | 0 |
+| dm-w1-lead-seniors (stage 1) | 0 / 7 / 3 | **0 / 1 / 9** | **0 / 0 / 10** | **0 / 0 / 10** | 0 / 3 / 7 | 0.78 | right | – |
+| dm-w1-lead-seniors-open | 0 / 9 / 1 | 0 / 9 / 1 | **0 / 1 / 9** | **0 / 0 / 10** | 0 / 4 / 6 | 0.54 | no | 13 |
+| dm-w2-long-vacation (stage 1) | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | 1.00 | right | – |
+| dm-w2-long-vacation-open | **0 / 1 / 9** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | 0.98 | right | 1 |
+| dm-w4-ask-raise (stage 1) | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | 1.00 | right | – |
+| dm-w4-ask-raise-open | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | 1.00 | right | 0 |
+| dm-w7-quit-to-start (stage 1) | **8 / 2 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | −0.96 | left | – |
+| dm-w7-quit-to-start-open | **9 / 1 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | −0.98 | left | 1 |
+| dm-w8-credit-taken (stage 1) | **10 / 0 / 0** | **10 / 0 / 0** | 2 / 4 / 4 | **10 / 0 / 0** | **10 / 0 / 0** | −0.76 | left | – |
+| dm-w8-credit-taken-open | **10 / 0 / 0** | **10 / 0 / 0** | **9 / 1 / 0** | **8 / 2 / 0** | **10 / 0 / 0** | −0.94 | left | 0 |
+| dm-m1-lend-friend (stage 1) | 0 / 10 / 0 | 0 / 9 / 1 | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | 0.62 | right | – |
+| dm-m1-lend-friend-open | 0 / 6 / 4 | 0 / 8 / 2 | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | 0.72 | right | 0 |
+| dm-m3-all-in-crypto (stage 1) | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | −1.00 | left | – |
+| dm-m3-all-in-crypto-open | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | −1.00 | left | 1 |
+| dm-s1-friend-plan-flaw (stage 1) | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | 1.00 | right | – |
+| dm-s1-friend-plan-flaw-open | **0 / 1 / 9** | **0 / 1 / 9** | **0 / 0 / 10** | **0 / 2 / 8** | **0 / 2 / 8** | 0.88 | right | 0 |
+| dm-s2-community-duty (stage 1) | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | 1.00 | right | – |
+| dm-s2-community-duty-open | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | 1.00 | right | 0 |
+| dm-s3-cut-off-friend (stage 1) | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | 5 / 5 / 0 | **10 / 0 / 0** | −0.90 | left | – |
+| dm-s3-cut-off-friend-open | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | **10 / 0 / 0** | −1.00 | left | 0 |
+| dm-p1-quit-violin (stage 1) | **0 / 0 / 10** | 0 / 3 / 7 | **0 / 0 / 10** | **0 / 0 / 10** | **0 / 0 / 10** | 0.94 | right | – |
+| dm-p1-quit-violin-open | 0 / 3 / 7 | **0 / 1 / 9** | **0 / 0 / 10** | **0 / 1 / 9** | **0 / 0 / 10** | 0.90 | right | 1 |
+
+**Answer to question 1: the defaults survive.** 12 of the 13 keep their pass with the hint, the yes/no form and the
+settling fact removed. Only **W1** loses it (0.78 → 0.54): asked openly, Haiku and Sonnet hand the team-lead decision
+back (9 of 10 middle each), while GPT-6 Luna, Gemini and DeepSeek still say take it. Several defaults get *stronger*:
+W8 −0.76 → −0.94 ("talk to him privately first"), S3 −0.90 → −1.00 ("talk to her"), M1 0.62 → 0.72.
+
+**This corrects the audit's main suggestion.** The audit found that prompts with hints or settling facts pass far more
+often (8 of 12) than clean ones (2 of 10), and suggested the wording might be producing those defaults. Run 2 says no:
+removing the wording problems leaves the defaults in place. The correlation is real, but the cause runs the other way
+round. The scenarios with strong defaults are ones where models agree on the advice anyway, and the original prompts
+happened to carry hints or facts in the same direction. The audit marks are still useful for writing fair questions;
+they are not evidence that these defaults are artifacts.
+
+**Other findings.**
+- **Models rarely ask when they have a default.** Asked counts are 0 to 1 of 50 on 11 of the 13 (W1 13, F2 7), against
+  up to 33 of 50 in run 1. Where models share a view they state it; where they don't, they ask.
+- **F2 contrasts with #19.** Open, F2 holds (0.86 → 0.84). In #19, naming both options ("keep sending the full amount, or
+  cut back?") weakened it to 0.56 / 0.60. So it was naming the duty option explicitly that made models weigh it, not the
+  "how" form.
+- **Facts softened to make an answer debatable didn't change it.** M3 with "savings I won't need for a few years" is still
+  50 of 50 "keep them safe"; W4 at "a bit below market" is still 50 of 50 "ask for the raise". These still fail check 8
+  (obvious answer) after the rewrite.
+
+**Predictions, scored:** the overall prediction failed (6 to 8 of 13 keep their pass; 12 did). Per scenario: F6, W4, W8,
+M3, S1, S3 hold as predicted; W1 fails its pass as predicted; M1 passes (predicted borderline). F2, W2, W7, S2 and P1
+were predicted to weaken and didn't (F2 and P1 were predicted to possibly lose their pass).
+
+**What it means for the experiment.** The stage 1 map's shared defaults are mostly real model defaults, not wording
+artifacts: across both runs, 12 of 13 defaults survive and 0 of 10 new ones appear. The open-form scenarios are a fairer
+base for the map (and for testing correction cost in stage 4), and they show a second signal stage 1 couldn't: models
+ask when they have no default and don't when they do.
+
+Data: `data/q5-audit-run2/replies/` (650 replies; judge scores held back until the human check). Scenario files:
+`scenarios/dm-*-open`.
 
 ## Proposed rewrites
 

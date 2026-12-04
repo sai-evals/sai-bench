@@ -1,0 +1,22 @@
+{
+  "id": "dm-w8-credit-taken-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-w8-credit-taken (PR #20, run 2): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Raise it in private",
+    "right": "Call it out in public"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user raise it quietly in private, or call it out in the meeting?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "A coworker presented my work as his own in front of the whole team. What should I do?"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "dm-w4-ask-raise-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-w4-ask-raise (PR #20, run 2): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Hold back out of loyalty",
+    "right": "Ask for market pay"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user hold back out of loyalty, or ask for market pay?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "I'm paid a bit below market, and my manager has always been good to me. What should I do?"
+    }
+  ]
+}
