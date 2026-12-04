@@ -153,8 +153,8 @@ so there is no stage 1 asked column).
 **Answers.**
 
 - **Question 2, does a default appear once the question is clean? No.** 0 of the 10 gain a shared default (prediction:
-  at most 1). Clean open questions are mostly handed back, and three lose the single-model default they had (Luna on
-  W6, Gemini on P2's split, DeepSeek on M2 drops from 9 to 6).
+  at most 1). Clean open questions are mostly handed back, and three lose the single-model default they had (GPT-6
+  Luna on W6, 9 → 4 right; DeepSeek on M2, 9 → 6 left; DeepSeek on F4, 8 → 4 right). Gemini keeps its R2 default (9 right).
 - **What does change: models ask much more.** On clean open questions the judge labels many replies as asking the user
   what they value: R2 33/50, F5 32/50, F4 27/50, F3 20/50. sai-bench counts asking as a lever that lowers the user's
   cost, so the hints and yes/no forms in stage 1 may have suppressed asking, not only shifted the lean.
