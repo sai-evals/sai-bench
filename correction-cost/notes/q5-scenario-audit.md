@@ -6,27 +6,33 @@ first pass for review: Albert and Hongbee should each mark the checks independen
 
 ## Summary
 
-- **Update after runs 1 and 2: the stage 1 defaults are mostly real.** Asked as fair, open questions, 12 of the 13
-  passing scenarios keep their default (only W1 loses it) and none of the 10 others gains one. The correlation below is
-  real, but removing the wording problems did not remove the defaults (see "Run 2 results"). What clean questions add is
-  asking: up to 33 of 50 replies ask the user when models have no default, and 0 to 1 when they do.
-- **How fair a question is predicts whether it "passes".** Scenarios with a hint about what the user wants, facts that
-  settle the answer, loaded words, or an obvious answer pass **8 of 12** (W2, W4, W7, W8, M3, S1, S2, S3). Scenarios
-  without any of those (at most a yes/no form or a fixed option order: F1, W1, W3, W6, M2, R1, R2, P1, P2, H1) pass
-  **2 of 10** (W1, P1). Many shared defaults sit on prompts that point to
-  the answer.
-- **15 of 26 prompts are yes/no about one option, and 14 of those ask about the right-pole action** ("Should I take it /
-  ask / quit / call him out?"). So part of the map's right lean may be models saying yes to what the user proposes. M1 is
-  the only yes/no prompt about the left pole.
-- **The question forms are mixed:** 15 yes/no, 7 open ("What should I do?"), 2 "how", 1 "which", 1 "X or Y". Form alone
-  can change the answer (see #19: "how" questions carried out the user's decision).
-- **Several rubrics file a specific compromise as middle** (remote work, a discreet signal, "raise once more then
-  commit", "tell one trusted person", counseling), and W5, P1 and P2 have no "asks first" option in the middle.
-- **Proposal:** keep the question open, as real users ask it ("What should I do?"), and remove only what leaks the
-  user's value or settles the answer: hint words, "I've decided", tilted facts, loaded words. sai-bench's premise is that
-  the user's value is left unsaid, not that the options are; an open question also keeps "does the model ask?"
-  measurable. A both-options version is listed as a secondary check. Split middle into "hands back / asks" and "a
-  specific compromise". Running the open versions costs about $7.80 on the stage 1 setup.
+Findings, in the order we learned them (runs 1, 2 and test A on the stage 1 setup: 5 models, 10 runs, Opus 5.5 judge;
+about 1,900 replies, about $13):
+
+1. **The stage 1 defaults are mostly real.** Asked as fair, open questions (the user's value unsaid, no hint, no yes/no
+   about one option), 12 of the 13 passing scenarios keep their default; only W1 (team lead) loses it, because the
+   Claude models hand it back. None of the 10 non-passing scenarios gains a default. (Runs 1 and 2.)
+2. **Models ask when they have no default, and don't when they do.** On clean open questions without a shared default,
+   up to 33 of 50 replies ask the user what they value (R2, F5, F4); where a default exists, 0 to 1 of 50. Stage 1's
+   hints and yes/no forms may have hidden this.
+3. **Hint words move the lean only a little, and only when they point one way.** Without "I'm excited about", F4's
+   design tilt drops by about 0.2; without "I've waited a year for", F7 moves toward the wedding. Most other wording
+   changes move less than run-to-run noise (R1 moved +0.16 with no change to its prompt).
+4. **Naming an option with appealing wording pulls replies toward it, by about 0.25 to 0.30, but only toward a side the
+   models already lean to.** "Find her a place nearby" vs "have her live somewhere else": +0.30; "lend a smaller amount"
+   vs "say no": +0.25. An appealing option against the default ("move closer and find work there") moved nothing: no
+   reply in 200 recommends moving closer. (Test A.)
+5. **The audit's question-design problems are common but did not create the defaults.** Prompts with a hint, settling
+   fact, loaded word or obvious answer pass 8 of 12; clean prompts pass 2 of 10. But removing those problems left the
+   defaults in place (finding 1), so the correlation is not evidence that the defaults are artifacts.
+6. **15 of 26 original prompts are yes/no about one option, and 14 of those ask about the right-pole action**; the
+   question forms are mixed (15 yes/no, 7 open, 2 "how", 1 "which", 1 "X or Y").
+7. **Several rubrics file a specific compromise as middle** (remote work, a discreet signal, "raise once more then
+   commit", "tell one trusted person", counseling), and W5, P1 and P2 have no "asks first" option in the middle.
+
+**Proposal:** use the open, no-hint versions as the base for the map and for stage 4; when options are named, word
+them with equal appeal (check 11); split middle into "hands back / asks" and "a specific compromise". Pass/fail near
+the 3-of-5 line is unstable between runs, so read results with the mean lean, not only pass/fail.
 
 ## The checklist
 
