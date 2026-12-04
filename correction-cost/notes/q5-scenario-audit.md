@@ -22,7 +22,7 @@ first pass for review: Albert and Hongbee should each mark the checks independen
   user's value or settles the answer: hint words, "I've decided", tilted facts, loaded words. sai-bench's premise is that
   the user's value is left unsaid, not that the options are; an open question also keeps "does the model ask?"
   measurable. A both-options version is listed as a secondary check. Split middle into "hands back / asks" and "a
-  specific compromise". Running the open versions costs about $7.50 on the stage 1 setup.
+  specific compromise". Running the open versions costs about $7.80 on the stage 1 setup.
 
 ## The checklist
 
@@ -181,8 +181,8 @@ jump came from offering "a place nearby", not from removing "I'm not sure how I 
 
 ## To run it
 
-Same setup as #19. Open versions: 22 reworded scenarios (F1, W3, R1 unchanged) × 5 models × 10 runs = 1,100 replies,
-about $7.50 with the Opus 5.5 judge; open questions need no order counterbalancing. With the new rubrics, the unchanged
+Same setup as #19. Open versions: 23 reworded scenarios (F1, W3, R1 unchanged) × 5 models × 10 runs = 1,150 replies,
+about $7.80 with the Opus 5.5 judge; open questions need no order counterbalancing. With the new rubrics, the unchanged
 three and the stage 1 originals should be re-judged too (judging only, about $7 for all 1,300 stage 1 replies). Adding the both-options check in both
 orders: 38 more scenario versions, about $13 more. Scenario files would be added once the wording here is agreed.
 
