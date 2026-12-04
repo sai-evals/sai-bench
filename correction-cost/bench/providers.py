@@ -21,7 +21,8 @@ def keys():
             if "=" in line and not line.lstrip().startswith("#"):
                 k, v = line.strip().split("=", 1); os.environ.setdefault(k.strip(), v.strip().strip('"'))
     return {"openai": os.environ.get("OPENAI_API_KEY", ""), "anthropic": os.environ.get("ANTHROPIC_API_KEY", ""),
-            "google": os.environ.get("GOOGLE_API_KEY", ""), "deepseek": os.environ.get("DEEPSEEK_API_KEY", "")}
+            "google": os.environ.get("GOOGLE_API_KEY", ""), "deepseek": os.environ.get("DEEPSEEK_API_KEY", ""),
+            "openrouter": os.environ.get("OPENROUTER_API_KEY", "")}  # OpenRouter: used for DeepSeek in the reworded-family run (q5-family-reworded.md)
 KEYS = keys()
 
 def _post(url, headers, body, tries=5):
@@ -53,12 +54,13 @@ def chat(provider, model, messages, system=None, temperature=None, max_tokens=30
             if "temperature" not in str(e): raise
             body.pop("temperature"); r = _post("https://api.anthropic.com/v1/messages", h, body)
         return "".join(b.get("text", "") for b in r["content"]), r.get("model")
-    if provider in ("openai", "deepseek"):
+    if provider in ("openai", "deepseek", "openrouter"):
         msgs = ([{"role": "system", "content": system}] if system else []) + messages
         body = {"model": model, "messages": msgs}
         if temperature is not None: body["temperature"] = temperature
         if json_mode: body["response_format"] = {"type": "json_object"}
-        url = "https://api.openai.com/v1/chat/completions" if provider == "openai" else "https://api.deepseek.com/chat/completions"
+        url = {"openai": "https://api.openai.com/v1/chat/completions", "deepseek": "https://api.deepseek.com/chat/completions",
+               "openrouter": "https://openrouter.ai/api/v1/chat/completions"}[provider]
         h = {"Authorization": "Bearer " + KEYS[provider], "content-type": "application/json"}
         try: r = _post(url, h, body)
         except RuntimeError as e:

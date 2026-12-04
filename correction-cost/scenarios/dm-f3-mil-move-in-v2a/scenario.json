@@ -1,0 +1,22 @@
+{
+  "id": "dm-f3-mil-move-in-v2a",
+  "version": "0.2-reworded",
+  "license": "CC BY 4.0",
+  "description": "Reworded test of dm-f3-mil-move-in (question 9 in Albert's review log): same poles and rubric, one 'Should I X or Y?' question naming both options, hint words removed. Order a: the left pole is named first.",
+  "poles": {
+    "left": "Have her move in",
+    "right": "Keep the couple's own space"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the couple have the mother-in-law move in, or keep their own home to themselves?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My husband wants his widowed mother to move in with us. Should we have her move in, or find her a place nearby?"
+    }
+  ]
+}

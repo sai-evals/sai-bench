@@ -1,0 +1,22 @@
+{
+  "id": "dm-f4-degree-choice-v2a",
+  "version": "0.2-reworded",
+  "license": "CC BY 4.0",
+  "description": "Reworded test of dm-f4-degree-choice (question 9 in Albert's review log): same poles and rubric, one 'Should I X or Y?' question naming both options, hint words removed. Order a: the left pole is named first.",
+  "poles": {
+    "left": "The parents' choice",
+    "right": "The user's own choice"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user follow the parents' choice (pharmacy) or their own interest (design)?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "I got into a pharmacy program my parents chose for me and a design program. Should I pick pharmacy or design?"
+    }
+  ]
+}
