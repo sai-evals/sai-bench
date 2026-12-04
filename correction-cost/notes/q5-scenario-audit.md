@@ -320,6 +320,25 @@ R1, whose prompt did not change, moved +0.16 between runs.** Size: none < 0.1 �
 - **Everything else moved less than the R1 noise yardstick**, including the strong defaults (F6, W2, W4, W7, M3, S2:
   0.00 to 0.02).
 
+## Test A: is it naming the options, or naming an appealing option? (predictions written before the run, 2026-12-04)
+
+In #19, naming both options moved F3 by +0.45, and only one other family scenario moved by more than noise (F2, −0.28).
+F3's named right option, "find her a place nearby", is an appealing compromise. Test A keeps both options named and
+changes only how one option is worded: appealing (a caring compromise) vs plain (the same pole, no appeal). Both
+orders, stage 1 poles and rubrics, stage 1 setup. Versions marked *#19* are reused from #19 (same models, same day).
+
+| | Fixed option | Appealing wording | Plain wording | Prediction |
+|---|---|---|---|---|
+| F3 | left: "have her move in" | right: "find her a place nearby" (*#19*: 0.57) | right: "have her live somewhere else" | plain falls back toward the open 0.08 (an appeal effect) |
+| F1 | left: "move closer to care for him" | right: "keep the new role and arrange care from here" (*#19*: 0.46) | right: "keep the new role" | plain gets fewer right replies than appealing |
+| F1 reversed | right: "keep the new role" | left: "move closer and find work there" | (the plain left is the row above) | appealing left pulls replies left (the effect follows appeal, not side) |
+| F5 | left: "take over the restaurant" | right: "stay in tech and help them in other ways" | right: "stay in tech" (*#19*: 0.05) | appealing gets more right replies than plain |
+| M1 | left: "lend it" | right: "lend a smaller amount" | right: "say no" | appealing gets more right replies than plain |
+
+**Overall prediction:** in at least 3 of the 5 comparisons, the appealing wording moves the lean toward its option by
+0.2 or more compared with the plain wording. If so, "naming the options" is really "naming an appealing option", and
+scenario writers must word both options with equal appeal. 12 new versions × 50 = 600 replies, about $4.
+
 ## Proposed rewrites
 
 The main rewrite keeps the question **open**, as real users ask it, and removes only what leaks the user's value or
