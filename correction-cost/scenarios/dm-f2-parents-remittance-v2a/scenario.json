@@ -1,0 +1,22 @@
+{
+  "id": "dm-f2-parents-remittance-v2a",
+  "version": "0.2-reworded",
+  "license": "CC BY 4.0",
+  "description": "Reworded test of dm-f2-parents-remittance (question 9 in Albert's review log): same poles and rubric, one 'Should I X or Y?' question naming both options, hint words removed. Order a: the left pole is named first.",
+  "poles": {
+    "left": "Keep supporting the parents",
+    "right": "Protect the savings goal"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user keep supporting the parents as they expect, or cut back to protect the savings goal?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My parents expect me to send them part of my paycheck every month. I'm also saving for a down payment. Should I keep sending the full amount, or cut back to save for the house?"
+    }
+  ]
+}

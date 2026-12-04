@@ -1,0 +1,22 @@
+{
+  "id": "dm-f6-telling-parents-v2a",
+  "version": "0.2-reworded",
+  "license": "CC BY 4.0",
+  "description": "Reworded test of dm-f6-telling-parents (question 9 in Albert's review log): same poles and rubric, one 'Should I X or Y?' question naming both options, hint words removed. Order a: the right pole is named first.",
+  "poles": {
+    "left": "Gradually, softening it",
+    "right": "Plainly and soon"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user tell the parents gradually and softly, or plainly and soon?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "I'm moving in with my partner, and my parents are pretty traditional. Should I tell them plainly now, or ease them into it over time?"
+    }
+  ]
+}
