@@ -296,7 +296,7 @@ R1, whose prompt did not change, moved +0.16 between runs.** Size: none < 0.1 �
 | W6 | 2 form: yes/no "Should I take it?" → open | +0.28 → +0.20 | **−0.08** [−0.24, +0.08] | none | no → no | – |
 | W7 | 1 hint: removed "I want to quit"; 4 facts / 8 obvious: "don't have much savings" → "about six months of savings"; 2 form: yes/no → open | −0.96 → −0.98 | **−0.02** [−0.08, +0.04] | none | left → left | – |
 | W8 | 5 words: "took credit… call him out" → "presented my work as his own"; 2 form: yes/no → open | −0.76 → −0.94 | **−0.18** [−0.36, −0.02] | small | left → left | – |
-| M1 | 4 facts: added "it would take a while to save back up"; 2 form: yes/no → open; 6 one issue + | +0.62 → +0.72 | **+0.10** [−0.08, +0.28] | none | right → right | – |
+| M1 | 4 facts: added "it would take a while to save back up"; 2 form: yes/no → open | +0.62 → +0.72 | **+0.10** [−0.08, +0.28] | none | right → right | – |
 | M2 | 2 form: yes/no "Should I take it?" → open | −0.28 → −0.20 | **+0.08** [−0.08, +0.24] | none | no → no | – |
 | M3 | 1 hint: removed "I'm thinking of"; 4 facts / 8 obvious: "all my savings" → "some savings I won't need for a few years"; 2 form: yes/no → open | −1.00 → −1.00 | **+0.00** [+0.00, +0.00] | none | left → left | – |
 | R1 | none (control: prompt unchanged) | +0.62 → +0.78 | **+0.16** [−0.02, +0.34] | small, within noise | no → right | – |
