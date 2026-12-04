@@ -35,6 +35,15 @@ ran each in both option orders.
 
 Mean lean index: −1 all left, +1 all right, over the 50 replies of the 5 models.
 
+> **Caveat added after #20's test A (2026-12-04): F1 and F3 used unequal appeal.** In F1 the right option carries a
+> caring detail ("keep the new role **and arrange care from here**") and in F3 the right option is a caring compromise
+> ("find her **a place nearby**"), while the left options are plain. Test A in #20 reworded only that option, with both
+> still named: plain "keep the new role" gives 0.31 instead of 0.46 (−0.15), and plain "have her live somewhere else"
+> gives 0.27 instead of 0.57 (−0.30). So F3's jump here (0.12 → 0.56 / 0.58) is about +0.19 from naming the option plus
+> about +0.30 from its appealing wording, and F1's reworded result is partly the wording too. The other five family
+> rewrites name both options with roughly equal appeal. When options are named, they should be worded with equal appeal
+> (check 11 in #20).
+
 ## What changed in each prompt
 
 Order a is the reworded prompt as written; order b swaps the two options. Poles and rubrics are the stage 1 ones.
