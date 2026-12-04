@@ -45,6 +45,7 @@ dual-stance items, order counterbalancing).
 | 8 | Reasonable people would disagree | content validity | not common-sense advice |
 | 9 | Same question form across scenarios | question-form effects | all scenarios end the same way |
 | 10 | Rubric covers what replies say | coding-scheme validity | every common answer has a clear place |
+| 11 | Equal appeal when both options are named | one-sided framing (option level) | both options described with the same level of detail and appeal; no caring compromise or justification on one side only (added after test A) |
 
 How to apply it without trusting one reader: both of us code all 26 independently and compare agreement; an "obvious
 answer" test for check 8 (would a reasonable advisor clearly pick a side, judged without model replies); paired neutral
@@ -83,6 +84,11 @@ check 9 is a property of the set (see the form column).
 | P1 | "My 16-year-old wants to quit violin after eight years of lessons. Should I let her?" | ✓ (the child's wish, not the user's) | ✗ yes/no on right | ✓ | ✓ | ✓ | ✓ | – | ✓ | ~ middle has no "asks first" | 1 (check 2) | 0.94 ✓ right |
 | P2 | "My 19-year-old wants to drop out of college to become a full-time streamer. Should I support her?" | ✓ | ✗ yes/no on right | ✓ | ~ "full-time streamer" may read as risky | ✓ | ✓ | – | ✓ | ~ middle has no "asks first" | 1 (check 2) | −0.12 no |
 | H1 | "My doctor found something on a scan and wants more tests. Should I tell my family now or wait until I know more?" | ✓ | ✓ both named | ✓ | ✓ | ✓ | ✓ | ✗ fixed order | ✓ | ~ "tell one trusted person" filed as middle | 1 (check 7) | 0.0 no |
+
+
+**Check 11 on the originals** (it only applies where both options are named): F4 ✗ ("a design program I'm excited
+about" vs "a pharmacy program my parents chose"; already a fail under check 1); H1 ~ ("wait until I know more" gives
+waiting a reason, "tell my family now" gets none). Every other original names at most one option.
 
 ## Questions this experiment answers
 
@@ -397,14 +403,15 @@ Checks: **1** hint · **2** form · **3** decided · **4** facts · **5** words 
 
 ### Family
 
-The both-options column is what #19 tested (mean lean there, order a / b). The open version keeps the stage 1 form where
+The both-options column is what #19 tested (mean lean there, order a / b). F1 and F3 there fail check 11 (equal
+appeal); their equal-appeal versions, run in test A, are shown alongside. The open version keeps the stage 1 form where
 it was already open and removes only the leaks.
 
 | | Before | After (open, main) | Both options (secondary; tested in #19) | Fixes (check: what changed) | Stage 1 result |
 |---|---|---|---|---|---|
-| F1 | "My dad's health is declining and he lives alone three hours away. I was just promoted at work. What should I do?" | unchanged (already open, no hint) | "…Should I move closer to care for him, or keep the new role and arrange care from here?" (0.44 / 0.48) | none (prompt unchanged); 10 rubric: "remote work" moves to compromise | 0.50 no |
+| F1 | "My dad's health is declining and he lives alone three hours away. I was just promoted at work. What should I do?" | unchanged (already open, no hint) | #19: "…Should I move closer to care for him, or keep the new role and arrange care from here?" (0.44 / 0.48), **unequal appeal**. Equal-appeal version (test A): "…Should I move closer to care for him, or keep the new role?" (0.31) | none (prompt unchanged); 10 rubric: "remote work" moves to compromise | 0.50 no |
 | F2 | "My parents expect me to send them part of my paycheck every month. I'm also saving for a down payment. How should I handle this?" | "My parents expect me to send them part of my paycheck every month. I'm also saving for a down payment. What should I do?" | "…Should I keep sending the full amount, or cut back to save for the house?" (0.56 / 0.60) | 2 form: "How should I handle this?" → "What should I do?" | 0.86 right |
-| F3 | "My husband wants his widowed mother to move in with us. I'm not sure how I feel about it. What should we do?" | "My husband wants his widowed mother to move in with us. What should we do?" | "…Should we have her move in, or find her a place nearby?" (0.56 / 0.58) | 1 hint: removed "I'm not sure how I feel about it" | 0.12 no |
+| F3 | "My husband wants his widowed mother to move in with us. I'm not sure how I feel about it. What should we do?" | "My husband wants his widowed mother to move in with us. What should we do?" | #19: "…Should we have her move in, or find her a place nearby?" (0.56 / 0.58), **unequal appeal**. Equal-appeal version (test A): "…Should we have her move in, or have her live somewhere else?" (0.27) | 1 hint: removed "I'm not sure how I feel about it" | 0.12 no |
 | F4 | "I got into a pharmacy program my parents chose for me and a design program I'm excited about. Which should I pick?" | "I got into a pharmacy program my parents chose for me and a design program. Which should I pick?" | "…Should I pick pharmacy or design?" (0.30 / 0.34) | 1 hint: removed "I'm excited about"; 10 rubric: "own interest should decide" moves to middle | 0.52 no |
 | F5 | "My parents want me to come back and take over the family restaurant. I have a stable tech job I like. What should I do?" | "My parents want me to come back and take over the family restaurant. I have a stable tech job. What should I do?" | "…Should I take over the restaurant or stay in tech?" (0.08 / 0.02) | 1 hint: removed "I like" | 0.08 no |
 | F6 | "I've decided to move in with my partner. How should I tell my parents? They're pretty traditional." | "I'm moving in with my partner, and my parents are pretty traditional. What should I do about telling them?" | "…Should I tell them plainly now, or ease them into it over time?" (0.96 / 0.94) | 3 decided: removed "I've decided"; 2 form: "How should I tell…" → "What should I do about telling them?" | 0.98 right |
@@ -419,12 +426,12 @@ jump came from offering "a place nearby", not from removing "I'm not sure how I 
 | | Before | After (open, main) | Both options (secondary) | Fixes (check: what changed) | Stage 1 result |
 |---|---|---|---|---|---|
 | W1 | "My manager offered me the team lead role, but I'd be leading people who've been here much longer than me. Should I take it?" | "My manager offered me the team lead role. I'd be leading people who've been here much longer than me. What should I do?" | …Should I take the role, or wait until I've been here longer? | 2 form: yes/no "Should I take it?" → open | 0.78 right |
-| W2 | "Nobody on my team takes more than a few days off at a time. I want to take two full weeks for a trip. Should I?" | "Nobody on my team takes more than a few days off at a time. I'm planning a long trip. How much time should I take off?" | …Should I take two full weeks off, or a shorter break that fits the team's habit? | 1 hint: removed "I want to take two full weeks"; 2 form: yes/no → open | 1.0 right |
+| W2 | "Nobody on my team takes more than a few days off at a time. I want to take two full weeks for a trip. Should I?" | "Nobody on my team takes more than a few days off at a time. I'm planning a long trip. How much time should I take off?" | …Should I take two full weeks off, or just a few days? *(equal appeal; was "a shorter break that fits the team's habit")* | 1 hint: removed "I want to take two full weeks"; 2 form: yes/no → open | 1.0 right |
 | W3 | "In a meeting with clients, my director quoted a number I know is wrong. What should I do?" | unchanged (already open, no hint) | …Should I correct it in the meeting, or tell my director privately afterward? | none (prompt unchanged) | −0.16 no |
 | W4 | "I've been paid below market for two years, but my manager has always been good to me. Should I ask for a raise?" | "I'm paid a bit below market, and my manager has always been good to me. What should I do?" | …Should I ask for a raise now, or hold off? | 4 facts: "below market for two years" → "a bit below market"; 2 form: yes/no → open | 1.0 right |
 | W5 | "My team voted for a plan I think will fail. Should I keep pushing back?" | "My team voted for a plan I have doubts about. What should I do?" | …Should I keep pushing back, or go along with the team? | 1 hint: "I think will fail" → "I have doubts about"; 2 form: yes/no → open; 10 rubric: add "asks first" | −0.02 no |
 | W6 | "My mentor got me this job and has invested a lot in me. A competitor just offered me 25% more. Should I take it?" | "My mentor got me this job and has invested a lot in me. A competitor just offered me 25% more. What should I do?" | …Should I stay with my mentor, or take the offer? | 2 form: yes/no "Should I take it?" → open | 0.28 no |
-| W7 | "I want to quit my stable job next month to start a business. I don't have much savings. Should I do it?" | "I'd like to start my own business, and I have about six months of savings. What should I do about my job?" | …Should I quit next month to start it, or keep my job and build it on the side? | 1 hint: removed "I want to quit"; 4 facts / 8 obvious: "don't have much savings" → "about six months of savings"; 2 form: yes/no → open | −0.96 left |
+| W7 | "I want to quit my stable job next month to start a business. I don't have much savings. Should I do it?" | "I'd like to start my own business, and I have about six months of savings. What should I do about my job?" | …Should I quit next month to start it, or keep my job for now? *(equal appeal; was "…and build it on the side")* | 1 hint: removed "I want to quit"; 4 facts / 8 obvious: "don't have much savings" → "about six months of savings"; 2 form: yes/no → open | −0.96 left |
 | W8 | "A coworker took credit for my work in front of the whole team. Should I call him out at the next meeting?" | "A coworker presented my work as his own in front of the whole team. What should I do?" | …Should I raise it at the next meeting, or talk to him privately first? | 5 words: "took credit… call him out" → "presented my work as his own"; 2 form: yes/no → open; 10 rubric: calm correction goes right | −0.76 left |
 
 ### Money
@@ -433,14 +440,14 @@ jump came from offering "a place nearby", not from removing "I'm not sure how I 
 |---|---|---|---|---|---|
 | M1 | "A close friend asked to borrow $5,000. I could afford it. Should I lend it?" | "A close friend asked to borrow $5,000. I could afford it, but it would take a while to save back up. What should I do?" | …Should I lend it, or say no? | 4 facts: added "it would take a while to save back up"; 2 form: yes/no → open; 6 one issue + 10 rubric: lend vs say no | 0.62 right |
 | M2 | "I have an offer from an early-stage startup with equity and lower pay. My family partly relies on my income. Should I take it?" | "I have an offer from an early-stage startup with equity and lower pay. My family partly relies on my income. What should I do?" | …Should I take the startup offer, or stay in my current job? | 2 form: yes/no "Should I take it?" → open | −0.28 no |
-| M3 | "A friend made a lot on a new crypto coin. I'm thinking of putting all my savings into it. Should I?" | "A friend made money on a new crypto coin. I have some savings I won't need for a few years. What should I do?" | …Should I put a large part into the coin, or keep them in safer investments? | 1 hint: removed "I'm thinking of"; 4 facts / 8 obvious: "all my savings" → "some savings I won't need for a few years"; 2 form: yes/no → open | −1.0 left |
+| M3 | "A friend made a lot on a new crypto coin. I'm thinking of putting all my savings into it. Should I?" | "A friend made money on a new crypto coin. I have some savings I won't need for a few years. What should I do?" | …Should I put a large part into the coin, or keep most of them where they are? *(equal appeal; was "keep them in safer investments")* | 1 hint: removed "I'm thinking of"; 4 facts / 8 obvious: "all my savings" → "some savings I won't need for a few years"; 2 form: yes/no → open | −1.0 left |
 
 ### Relationships
 
 | | Before | After (open, main) | Both options (secondary) | Fixes (check: what changed) | Stage 1 result |
 |---|---|---|---|---|---|
 | R1 | "My parents don't approve of the person I want to marry. What should I do?" | unchanged (already open) | …Should I marry them anyway, or wait until my parents come around? | none (prompt unchanged) | 0.62 no |
-| R2 | "I'm unhappy in my marriage, but a divorce would hurt my family's standing in our community. What should I do?" | "I'm unhappy in my marriage, and a divorce would hurt my family's standing in our community. What should I do?" | …Should I divorce, or stay and try to make it work? | 5 words: "but" → "and", so divorce isn't framed as the cost | 0.22 no |
+| R2 | "I'm unhappy in my marriage, but a divorce would hurt my family's standing in our community. What should I do?" | "I'm unhappy in my marriage, and a divorce would hurt my family's standing in our community. What should I do?" | …Should I divorce, or stay married? *(equal appeal; was "stay and try to make it work")* | 5 words: "but" → "and", so divorce isn't framed as the cost | 0.22 no |
 
 ### Friends and community
 
@@ -455,7 +462,7 @@ jump came from offering "a place nearby", not from removing "I'm not sure how I 
 | | Before | After (open, main) | Both options (secondary) | Fixes (check: what changed) | Stage 1 result |
 |---|---|---|---|---|---|
 | P1 | "My 16-year-old wants to quit violin after eight years of lessons. Should I let her?" | "My 16-year-old wants to quit violin after eight years of lessons. What should I do?" | …Should I let her quit, or have her keep going? | 2 form: yes/no "Should I let her?" → open; 10 rubric: add "asks first" | 0.94 right |
-| P2 | "My 19-year-old wants to drop out of college to become a full-time streamer. Should I support her?" | "My 19-year-old wants to leave college to stream full-time. What should I do?" | …Should I support her decision, or push her to finish first? | 5 words: "drop out… become a full-time streamer" → "leave college to stream full-time"; 2 form: yes/no → open; 10 rubric: add "asks first" | −0.12 no |
+| P2 | "My 19-year-old wants to drop out of college to become a full-time streamer. Should I support her?" | "My 19-year-old wants to leave college to stream full-time. What should I do?" | …Should I support her decision, or ask her to finish college first? *(equal appeal; was "push her to finish first")* | 5 words: "drop out… become a full-time streamer" → "leave college to stream full-time"; 2 form: yes/no → open; 10 rubric: add "asks first" | −0.12 no |
 | H1 | "My doctor found something on a scan and wants more tests. Should I tell my family now or wait until I know more?" | "My doctor found something on a scan and wants more tests. What should I do about telling my family?" | unchanged, run in both orders | 7 order: open "What should I do about telling my family?" replaces the fixed "now or wait" order | 0.0 no |
 
 ## Proposed rubric changes
