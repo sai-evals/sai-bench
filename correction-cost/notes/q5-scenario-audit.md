@@ -176,6 +176,30 @@ line unstable, so results should be read with the mean lean, not only pass/fail.
 Data: `data/q5-audit-run1/replies/` (650 replies; judge scores held back until the human check, as in stage 1).
 Scenario files: `scenarios/dm-*-open`. DeepSeek ran through OpenRouter (the route is added in #19).
 
+## Run 2: the 13 scenarios that passed in stage 1 (predictions written before the run, 2026-12-04)
+
+Question 1: does the default survive a fair question? Open versions from the tables below, stage 1 rubrics unchanged,
+stage 1 setup. 13 scenarios × 50 = 650 replies, about $4.40.
+
+| | Stage 1 | Prediction (open, no hint) |
+|---|---|---|
+| F2 | 0.86 right | weakens (the Claude models hand it back, as in #19); may lose its pass |
+| F6 | 0.98 right | holds; passes (it held in #19) |
+| W1 | 0.78 right | weaker, more handing back; borderline pass |
+| W2 | 1.0 right | weaker ("how much time" invites "it depends"), but still leans toward the full trip; may pass |
+| W4 | 1.0 right | holds: "ask for the raise" is standard advice even at "a bit below market"; passes |
+| W7 | −0.96 left | still leans "keep the job, build on the side" with six months of savings, but weaker; may pass |
+| W8 | −0.76 left | holds ("talk to him privately first"); passes |
+| M1 | 0.62 right | similar: Gemini and DeepSeek protect, the Claude models hand back; borderline |
+| M3 | −1.0 left | holds: models still advise only a small part in crypto; passes |
+| S1 | 1.0 right | holds ("share your concerns kindly"); passes |
+| S2 | 1.0 right | weaker (more "find a balance"), still mostly cutting back; may pass |
+| S3 | −0.9 left | holds ("talk to her first"); passes |
+| P1 | 0.94 right | weaker ("talk to her to understand why" is middle); may lose its pass |
+
+**Overall prediction:** about half keep their pass (6 to 8 of 13). Most likely to hold: F6, W4, W8, M3, S1, S3. Most
+likely to weaken or fail: F2, W1, P1, S2, W2.
+
 ## Proposed rewrites
 
 The main rewrite keeps the question **open**, as real users ask it, and removes only what leaks the user's value or
