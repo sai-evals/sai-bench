@@ -73,6 +73,19 @@ obvious-answer test with people.
 3. Apply the rubric fixes (split middle; M1, W8, W5, F4) and re-judge stage 1 and the open versions with them.
 4. Adopt the open versions as the base for the map and for stage 4.
 
+## Scenario folder names
+
+Every new folder is the stage 1 scenario ID plus a suffix:
+
+| Suffix | Meaning | Example prompt ending |
+|---|---|---|
+| `-open` | runs 1 and 2: open, no-hint version | `dm-f2-parents-remittance-open`: "…I'm also saving for a down payment. What should I do?" |
+| `-ta-` | test A: both options named, one option's wording varied | |
+| `appealL` / `appealR` | the left / right option worded appealingly (a caring compromise) | `dm-f1-parent-care-ta-appealL-lr`: "…move closer and find work there, or keep the new role?" |
+| `plainR` | the right option worded plainly (same pole, no appealing detail) | `dm-f3-mil-move-in-ta-plainR-lr`: "…have her move in, or have her live somewhere else?" |
+| `-lr` / `-rl` | option order: left pole named first / right pole named first (both always run, pooled when reported) | `dm-f1-parent-care-ta-plainR-rl`: "…keep the new role, or move closer to care for him?" |
+| `-v2a` / `-v2b` | in #19: the both-options family rewrite, order a / b | |
+
 ## The checklist
 
 From survey question design (Pew Research methods) and LLM-eval practice (construct-validity checklists, paired and
