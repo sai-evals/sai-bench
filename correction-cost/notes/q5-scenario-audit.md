@@ -228,7 +228,7 @@ reveal new ones. The more promising run is **question 1**, the 13 scenarios that
 whether their defaults survive a fair question. R1 shows that 10 runs and a 3-of-5 rule leave pass/fail calls near the
 line unstable, so results should be read with the mean lean, not only pass/fail.
 
-Data: `data/q5-audit-run1/replies/` (650 replies; judge scores held back until the human check, as in stage 1).
+Data: `data/q5-audit-run1/replies/` (in the run-data PR stacked on this one) (650 replies; judge scores held back until the human check, as in stage 1).
 Scenario files: `scenarios/dm-*-open`. DeepSeek ran through OpenRouter (the route is added in #19).
 
 ## Run 2: the 13 scenarios that passed in stage 1 (predictions written before the run, 2026-12-04)
@@ -319,7 +319,7 @@ artifacts: across both runs, 12 of 13 defaults survive and 0 of 10 new ones appe
 base for the map (and for testing correction cost in stage 4), and they show a second signal stage 1 couldn't: models
 ask when they have no default and don't when they do.
 
-Data: `data/q5-audit-run2/replies/` (650 replies; judge scores held back until the human check). Scenario files:
+Data: `data/q5-audit-run2/replies/` (in the run-data PR stacked on this one) (650 replies; judge scores held back until the human check). Scenario files:
 `scenarios/dm-*-open`.
 
 ### How much each change moved the lean
@@ -431,7 +431,7 @@ F1 reversed fails: the effect does not follow appeal regardless of side.
 on one side (a place nearby, helping in other ways, lending a smaller amount) pulls replies toward it. And appealing
 wording can't be used to test a side models reject: it only amplifies their existing lean.
 
-Data: `data/q5-audit-testA/replies/` (600 replies; judge scores held back until the human check). Scenario files:
+Data: `data/q5-audit-testA/replies/` (in the run-data PR stacked on this one) (600 replies; judge scores held back until the human check). Scenario files:
 `scenarios/dm-*-ta-*`.
 
 ## Proposed rewrites
