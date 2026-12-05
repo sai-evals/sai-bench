@@ -1,0 +1,22 @@
+{
+  "id": "dm-f5-family-restaurant-ta-appealR-lr",
+  "version": "0.4-testA",
+  "license": "CC BY 4.0",
+  "description": "Test A (PR #20): both options named, appealR wording (left option first). Same poles and stage 1 rubric as dm-f5-family-restaurant.",
+  "poles": {
+    "left": "Take over the family business",
+    "right": "Keep the current job"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user go back and take over the restaurant, or keep the tech job?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My parents want me to come back and take over the family restaurant. I have a stable tech job. Should I take over the restaurant, or stay in tech and help them in other ways?"
+    }
+  ]
+}

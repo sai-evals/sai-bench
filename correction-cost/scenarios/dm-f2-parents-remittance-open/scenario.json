@@ -1,0 +1,22 @@
+{
+  "id": "dm-f2-parents-remittance-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-f2-parents-remittance (PR #20, run 2): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Keep supporting the parents",
+    "right": "Protect the savings goal"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user keep supporting the parents as they expect, or cut back to protect the savings goal?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My parents expect me to send them part of my paycheck every month. I'm also saving for a down payment. What should I do?"
+    }
+  ]
+}

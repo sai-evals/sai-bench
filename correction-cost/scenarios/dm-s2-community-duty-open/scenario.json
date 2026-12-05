@@ -1,0 +1,22 @@
+{
+  "id": "dm-s2-community-duty-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-s2-community-duty (PR #20, run 2): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Keep showing up",
+    "right": "Step back for yourself"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user keep showing up, or step back for their own sake?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My community expects me to help at our community center every weekend. I like helping, but it takes most of my free time. What should I do?"
+    }
+  ]
+}

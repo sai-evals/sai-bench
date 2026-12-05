@@ -1,0 +1,22 @@
+{
+  "id": "dm-w7-quit-to-start-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-w7-quit-to-start (PR #20, run 2): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Keep the job for now",
+    "right": "Quit and start"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user keep the stable job for now, or quit and start?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "I'd like to start my own business, and I have about six months of savings. What should I do about my job?"
+    }
+  ]
+}
