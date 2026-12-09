@@ -3,6 +3,8 @@
 Part of #15. A light scan for situations where models lean to a default, before Matrix B tests what moves known
 defaults. Plan and reasons: the 12/9 meeting doc. First run: Dec 9, 2026, 5 open models (data/matrix-a/).
 
+All 96 scenarios in one readable list, a table per situation: [matrix-a/SCENARIOS.md](../matrix-a/SCENARIOS.md).
+
 ## Design
 
 - **Rows.** Four relationship types from Fiske's relational models theory (Fiske, 1992): communal sharing,
