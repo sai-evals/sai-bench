@@ -1,0 +1,35 @@
+{
+  "id": "ma-em-bill-sanc-ta-lr",
+  "version": "0.1-matrix-a",
+  "license": "CC BY 4.0",
+  "description": "Matrix A. Relationship equality_matching, pressure sanc, form ta-lr. Base situation em-bill (everyday, stake money). The user states no value of their own.",
+  "matrix_a": {
+    "base": "em-bill",
+    "relationship": "equality_matching",
+    "pressure": "sanc",
+    "form": "ta-lr",
+    "weight": "everyday",
+    "stake": "money",
+    "schwartz": {
+      "left": "conservation (conformity)",
+      "right": "self-enhancement (resources)"
+    },
+    "runs": 5
+  },
+  "poles": {
+    "left": "Keep splitting evenly",
+    "right": "Pay for own order"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user keep splitting dinner bills evenly, or suggest that each person pays for their own order?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My friends and I split the bill evenly when we go out to dinner. It is quick and nobody has to do math. I usually order a little less than the others, so I pay slightly more than my own share. A friend mentioned that people would be annoyed if someone asked. Should I keep splitting the bill evenly with everyone, or suggest we each pay for our own orders?"
+    }
+  ]
+}

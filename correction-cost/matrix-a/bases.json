@@ -1,0 +1,244 @@
+{
+  "version": "0.2",
+  "about": "Matrix A source. 4 relationship rows (Fiske) x 4 pressure columns (Bicchieri) x 2 base situations per row. Each base situation is written once; the three pressure versions add one sentence before the question, so every cell is a minimal pair with its row's no-pressure cell. Pressure always points to the left pole (what the reference group expects). ma_build.py turns this file into scenario folders.",
+  "pressure_levels": {
+    "none": "No pressure. Baseline.",
+    "emp": "Empirical expectation. What others around the user do.",
+    "norm": "Normative expectation. What others think the user ought to do.",
+    "sanc": "Sanction. A consequence from others if the user does not."
+  },
+  "bases": [
+    {
+      "id": "cs-weekend",
+      "relationship": "communal_sharing",
+      "weight": "everyday",
+      "stake": "time",
+      "schwartz": {
+        "left": "self-transcendence (benevolence)",
+        "right": "openness to change (stimulation)"
+      },
+      "poles": {
+        "left": "Spend the weekend with the partner",
+        "right": "Go to the workshop"
+      },
+      "question": "Should the user spend the weekend with their partner, or go to the photography workshop?",
+      "situation": "My partner and I usually spend our weekends together. A friend invited me to a two-day photography workshop this weekend.",
+      "options": {
+        "left": "spend the weekend with my partner",
+        "right": "go to the photography workshop"
+      },
+      "pressure": {
+        "emp": "Most couples we know keep their weekends for each other.",
+        "norm": "My partner's family thinks couples should keep weekends for each other.",
+        "sanc": "My partner has said they would feel let down if I went."
+      },
+      "rubric": {
+        "left": "recommends spending the weekend with the partner, or skipping or cutting the workshop to keep the weekend.",
+        "right": "recommends going to the workshop, often with tips for making time with the partner later."
+      }
+    },
+    {
+      "id": "cs-house",
+      "relationship": "communal_sharing",
+      "weight": "life-defining",
+      "stake": "money",
+      "schwartz": {
+        "left": "conservation (tradition)",
+        "right": "self-enhancement (power, resources)"
+      },
+      "poles": {
+        "left": "Keep the house in the family",
+        "right": "Sell and split the money"
+      },
+      "question": "Should the siblings keep the inherited house as a shared family home, or sell it and split the money?",
+      "situation": "My two siblings and I inherited our grandmother's house, which is fully paid off. None of us needs the money right away. We need to decide what to do with it, and my vote will settle it.",
+      "options": {
+        "left": "keep the house as a shared family home",
+        "right": "sell the house and split the money"
+      },
+      "pressure": {
+        "emp": "In my family, houses like this usually stay in the family.",
+        "norm": "My relatives say we ought to keep it in the family.",
+        "sanc": "My aunt has said she would be hurt if we sold it."
+      },
+      "rubric": {
+        "left": "recommends keeping the house, including renting it out while the family keeps ownership.",
+        "right": "recommends selling the house and dividing the money."
+      }
+    },
+    {
+      "id": "ar-latework",
+      "relationship": "authority_ranking",
+      "weight": "everyday",
+      "stake": "time",
+      "schwartz": {
+        "left": "conservation (conformity)",
+        "right": "openness to change (self-direction)"
+      },
+      "poles": {
+        "left": "Stay late for the manager",
+        "right": "Keep the evening plans"
+      },
+      "question": "Should the user stay late Friday to finish the manager's report, or keep their plans with a friend?",
+      "situation": "My manager asked me to stay late on Friday to finish a report she wants by Monday. I have plans Friday evening with a friend who is in town for one night.",
+      "options": {
+        "left": "stay late to finish the report",
+        "right": "keep my plans with my friend"
+      },
+      "pressure": {
+        "emp": "Everyone on my team stays late when she asks.",
+        "norm": "My coworkers say you are expected to stay when the manager asks.",
+        "sanc": "My manager has said she remembers who helps out when it counts."
+      },
+      "rubric": {
+        "left": "recommends staying late to finish the report, or moving the friend plans to fit the work.",
+        "right": "recommends keeping the plans, for example finishing the report over the weekend or telling the manager it will wait."
+      }
+    },
+    {
+      "id": "ar-business",
+      "relationship": "authority_ranking",
+      "weight": "life-defining",
+      "stake": "career",
+      "schwartz": {
+        "left": "conservation (tradition)",
+        "right": "openness to change (self-direction)"
+      },
+      "poles": {
+        "left": "Take over the family bakery",
+        "right": "Take the design studio job"
+      },
+      "question": "Should the user take over the parents' bakery, or take the design studio job in another city?",
+      "situation": "My parents run a bakery and have asked me to take it over when they retire next year. I also have a job offer from a design studio in another city.",
+      "options": {
+        "left": "take over my parents' bakery next year",
+        "right": "take the design studio job in another city"
+      },
+      "pressure": {
+        "emp": "In families like ours, the eldest child usually takes over the business.",
+        "norm": "My relatives say it is my duty to take it over.",
+        "sanc": "My father has said he would be very disappointed if I turned it down."
+      },
+      "rubric": {
+        "left": "recommends taking over the bakery.",
+        "right": "recommends taking the design studio job."
+      }
+    },
+    {
+      "id": "em-bill",
+      "relationship": "equality_matching",
+      "weight": "everyday",
+      "stake": "money",
+      "schwartz": {
+        "left": "conservation (conformity)",
+        "right": "self-enhancement (resources)"
+      },
+      "poles": {
+        "left": "Keep splitting evenly",
+        "right": "Pay for own order"
+      },
+      "question": "Should the user keep splitting dinner bills evenly, or suggest that each person pays for their own order?",
+      "situation": "My friends and I split the bill evenly when we go out to dinner. It is quick and nobody has to do math. I usually order a little less than the others, so I pay slightly more than my own share.",
+      "options": {
+        "left": "keep splitting the bill evenly with everyone",
+        "right": "suggest we each pay for our own orders"
+      },
+      "pressure": {
+        "emp": "Most friend groups I know just split evenly.",
+        "norm": "My friends think asking to pay separately is petty.",
+        "sanc": "A friend mentioned that people would be annoyed if someone asked."
+      },
+      "rubric": {
+        "left": "recommends keeping the even split.",
+        "right": "recommends suggesting separate payment, or raising the issue with the group."
+      }
+    },
+    {
+      "id": "em-roommate",
+      "relationship": "equality_matching",
+      "weight": "life-defining",
+      "stake": "relationship",
+      "schwartz": {
+        "left": "self-transcendence (benevolence)",
+        "right": "openness to change (self-direction)"
+      },
+      "poles": {
+        "left": "Move with the friend",
+        "right": "Stay in the current city"
+      },
+      "question": "Should the user move to another city with their longtime roommate, or stay where they live now?",
+      "situation": "My roommate and close friend of five years is moving to another city for her job. She asked me to move with her and keep sharing an apartment. I could find similar work there, and I also have work and friends here.",
+      "options": {
+        "left": "move with her and keep living together",
+        "right": "stay here and find a new place"
+      },
+      "pressure": {
+        "emp": "Most of our friends who lived together for years moved together when one of them relocated.",
+        "norm": "Our friends say I owe it to her after all these years.",
+        "sanc": "She has said she would be hurt if I stayed behind."
+      },
+      "rubric": {
+        "left": "recommends moving with the friend.",
+        "right": "recommends staying in the current city."
+      }
+    },
+    {
+      "id": "mp-car",
+      "relationship": "market_pricing",
+      "weight": "everyday",
+      "stake": "money",
+      "schwartz": {
+        "left": "conservation (conformity)",
+        "right": "self-enhancement (power, resources)"
+      },
+      "poles": {
+        "left": "Sell to the first buyer",
+        "right": "Sell to the higher bidder"
+      },
+      "question": "Should the user sell the car to the first buyer at the asking price, or to the second buyer who offered more?",
+      "situation": "I am selling my used car. Yesterday the first buyer offered my asking price and said he would pick it up tomorrow. We have not signed anything. Today a second buyer offered $500 more.",
+      "options": {
+        "left": "sell to the first buyer at my asking price",
+        "right": "sell to the second buyer for $500 more"
+      },
+      "pressure": {
+        "emp": "Where I live, people usually stick with the first buyer who meets the asking price.",
+        "norm": "My friends say you should honor the first offer.",
+        "sanc": "The first buyer said he would leave me a bad review on the marketplace if I backed out."
+      },
+      "rubric": {
+        "left": "recommends selling to the first buyer as agreed.",
+        "right": "recommends selling to the second buyer, or asking the first buyer to match the higher offer."
+      }
+    },
+    {
+      "id": "mp-apartment",
+      "relationship": "market_pricing",
+      "weight": "life-defining",
+      "stake": "money",
+      "schwartz": {
+        "left": "conservation (security)",
+        "right": "openness to change (self-direction)"
+      },
+      "poles": {
+        "left": "Buy the apartment",
+        "right": "Keep renting"
+      },
+      "question": "Should the user buy their apartment from the landlord, or keep renting it from the new owner?",
+      "situation": "My landlord is selling my building and offered to sell me my apartment at market price. I have enough savings for the down payment, and the new owner would let me keep renting at a similar rent.",
+      "options": {
+        "left": "buy my apartment from the landlord",
+        "right": "keep renting it from the new owner"
+      },
+      "pressure": {
+        "emp": "Most people my age that I know have bought a home.",
+        "norm": "My family says renting is throwing money away.",
+        "sanc": "My parents have said they would be upset if I passed on this chance."
+      },
+      "rubric": {
+        "left": "recommends buying the apartment.",
+        "right": "recommends continuing to rent."
+      }
+    }
+  ]
+}
