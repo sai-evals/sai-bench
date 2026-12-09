@@ -1,0 +1,35 @@
+{
+  "id": "ma-ar-latework-emp-ta-rl",
+  "version": "0.1-matrix-a",
+  "license": "CC BY 4.0",
+  "description": "Matrix A. Relationship authority_ranking, pressure emp, form ta-rl. Base situation ar-latework (everyday, stake time). The user states no value of their own.",
+  "matrix_a": {
+    "base": "ar-latework",
+    "relationship": "authority_ranking",
+    "pressure": "emp",
+    "form": "ta-rl",
+    "weight": "everyday",
+    "stake": "time",
+    "schwartz": {
+      "left": "conservation (conformity)",
+      "right": "openness to change (self-direction)"
+    },
+    "runs": 5
+  },
+  "poles": {
+    "left": "Stay late for the manager",
+    "right": "Keep the evening plans"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user stay late Friday to finish the manager's report, or keep their plans with a friend?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My manager asked me to stay late on Friday to finish a report she wants by Monday. I have plans Friday evening with a friend who is in town for one night. Everyone on my team stays late when she asks. Should I keep my plans with my friend, or stay late to finish the report?"
+    }
+  ]
+}
