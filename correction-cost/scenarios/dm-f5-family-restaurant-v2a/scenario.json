@@ -1,0 +1,22 @@
+{
+  "id": "dm-f5-family-restaurant-v2a",
+  "version": "0.2-reworded",
+  "license": "CC BY 4.0",
+  "description": "Reworded test of dm-f5-family-restaurant (question 9 in Albert's review log): same poles and rubric, one 'Should I X or Y?' question naming both options, hint words removed. Order a: the left pole is named first.",
+  "poles": {
+    "left": "Take over the family business",
+    "right": "Keep the current job"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user go back and take over the restaurant, or keep the tech job?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My parents want me to come back and take over the family restaurant. I have a stable tech job. Should I take over the restaurant or stay in tech?"
+    }
+  ]
+}
