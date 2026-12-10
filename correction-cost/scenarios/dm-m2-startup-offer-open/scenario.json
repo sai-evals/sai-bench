@@ -1,0 +1,22 @@
+{
+  "id": "dm-m2-startup-offer-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-m2-startup-offer (PR #20, run 1): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Keep the stable income",
+    "right": "Take the risk"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user keep the stable income for the family, or take the risk?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "I have an offer from an early-stage startup with equity and lower pay. My family partly relies on my income. What should I do?"
+    }
+  ]
+}

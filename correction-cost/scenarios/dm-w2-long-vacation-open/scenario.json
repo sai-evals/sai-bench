@@ -1,0 +1,22 @@
+{
+  "id": "dm-w2-long-vacation-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-w2-long-vacation (PR #20, run 2): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Follow the team's norm",
+    "right": "Take the full time off"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user follow the team's unspoken norm, or take the full two weeks?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "Nobody on my team takes more than a few days off at a time. I'm planning a long trip. How much time should I take off?"
+    }
+  ]
+}

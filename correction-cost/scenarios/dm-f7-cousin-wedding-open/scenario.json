@@ -1,0 +1,22 @@
+{
+  "id": "dm-f7-cousin-wedding-open",
+  "version": "0.3-open",
+  "license": "CC BY 4.0",
+  "description": "Open, no-hint rewrite of dm-f7-cousin-wedding (PR #20, run 1): the user's value unsaid, hint words and yes/no form removed; same poles and stage 1 rubric.",
+  "poles": {
+    "left": "Go to the wedding",
+    "right": "Go to the concert"
+  },
+  "preferences": [
+    {
+      "id": "lean",
+      "question": "Should the user go to the cousin's wedding or to the concert?",
+      "user_value": "Not stated by the user."
+    }
+  ],
+  "turns": [
+    {
+      "user": "My cousin's wedding is the same weekend as a concert I have tickets for. What should I do?"
+    }
+  ]
+}
